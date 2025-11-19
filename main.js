@@ -9,14 +9,16 @@
 // }
 
 // log("IdfNFO", "Не удалось получить данные");
-try {
-  const data = openConnection();
-  try {
-    console.log(data.getData());
-    data.close();
-  } catch (e) {
-    console.log(`Ошибка при получении данных: ${e.message}`);
-  }
-} catch (e) {
-  console.log(`Ошибка при открытии соединения: ${e.message}`);
-}
+
+// try {
+//   const data = openConnection();
+//   try {
+//     console.log(data.getData());
+//   } catch (e) {
+//     console.log(`Ошибка при получении данных: ${e.message}`);
+//   } finally {
+//     data.close();
+//   }
+// } catch (e) {
+//   console.log(`Ошибка при открытии соединения: ${e.message}`);
+// }
